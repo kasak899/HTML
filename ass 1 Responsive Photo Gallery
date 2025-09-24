@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Photo Gallery</title>
+  <style>
+    body { background: #fafafa; font-family: sans-serif; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .card { border-radius: 10px; overflow: hidden; box-shadow: 0 2px 8px #0002; background: #fff; }
+    .card img { width: 100%; display: block; transition: transform .3s; }
+    .card:hover img { transform: scale(1.05); filter: brightness(.8); }
+    @media(max-width:991px){ .gallery{grid-template-columns:repeat(2,1fr);} }
+    @media(max-width:768px){ .gallery{grid-template-columns:1fr;} }
+  </style>
+</head>
+<body>
+  <div class="gallery">
+    <h1>Responsive Photo Gallery</h1>
+    <h3>Different People have digerent eyes </h3>
+    <div class="card"><img src="https://media.istockphoto.com/id/172431642/photo/blue-eyes.jpg?s=612x612&w=0&k=20&c=alPeL3xRf58M5yk-fvmL7gwv2pndnSK7NJVF3cp0j_M=" alt="Nature 01"></div>
+    <div class="card"><img src="https://thumbs.dreamstime.com/b/macro-close-up-creative-make-up-theme-beautiful-female-eye-dry-paint-dust-pigment-face-purple-blue-color-art-95566495.jpg" alt="Nature 02"></div>
+    <div class="card"><img src="https://media.istockphoto.com/id/614116080/photo/close-up-studio-shot-of-woman-eye.jpg?s=612x612&w=0&k=20&c=2wOWVmj0Zdnah1W7QjkShLM3md80LPIt_Bay3q2ecNA=" alt="Nature 03"></div>
+    <div class="card"><img src="https://media.istockphoto.com/id/614115980/photo/close-up-studio-shot-of-woman-eye.jpg?s=612x612&w=0&k=20&c=5ksx1MfQmPaNd3hpezHxxml2-vsbXxFL5h0XIfLd7Ms=" alt="Nature 04"></div>
+    <div class="card"><img src="https://images.stockcake.com/public/f/2/0/f20e212a-94af-4cae-8c35-ef5866c5493c_large/colorful-eye-makeup-stockcake.jpg" alt="Nature 05"></div>
+    <div class="card"><img src="https://static.vecteezy.com/system/resources/thumbnails/069/647/895/small_2x/close-up-of-a-woman-s-eye-with-vibrant-colorful-makeup-and-eye-shadows-showcasing-creativity-photo.jpg" alt="Nature 06"></div>
+    <div class="card"><img src="https://images.stockcake.com/public/0/8/4/0847bfd6-055d-42c2-be3c-d349de744fa0_large/vibrant-eye-makeup-stockcake.jpg" alt="Nature 07"></div>
+    <div class="card"><img src="https://static.toiimg.com/thumb/msid-19442541,width-400,resizemode-4/19442541.jpg" alt="Nature 08"></div>
+    <div class="card"><img src="https://images.template.net/wp-content/uploads/2015/04/Killer-Eye-Pencil-Drawing.jpg" alt="Nature 09"></div>
+  </div>
+</body>
+</html>
